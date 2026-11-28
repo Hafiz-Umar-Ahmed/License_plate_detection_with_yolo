@@ -1,0 +1,15 @@
+# Core: notebook, predict.py and export_model.py
+ultralytics>=8.3,<9
+torch>=2.1
+datasets>=2.18
+pandas>=2.0
+matplotlib>=3.7
+pyyaml>=6.0
+opencv-python>=4.8
+numpy>=1.24
+
+# Optional extras
+easyocr>=1.7        # plate text reading (--ocr, notebook section 11)
+gradio>=4.0         # web demo (app.py)
+jupyterlab>=4.0     # running the notebook locally
+# onnx, onnxslim, onnxruntime  # only for export_model.py --format onnx
