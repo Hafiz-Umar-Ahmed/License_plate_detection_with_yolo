@@ -4,6 +4,9 @@ Single-class object detection (`license_plate`): a COCO-pretrained **YOLOv8n** i
 [`keremberke/license-plate-object-detection`](https://huggingface.co/datasets/keremberke/license-plate-object-detection)
 dataset. An optional EasyOCR step reads the detected plates (out of project scope).
 
+AI-use disclosure: pretrained YOLOv8n and EasyOCR models are used as components. A generative AI assistant (Claude, Anthropic) helped restructure this notebook and draft documentation. All experiment results come from the team's own executed runs. Team: edit this statement to match what each member actually did.
+Google Colab AI Edited Notebook:https://colab.research.google.com/drive/1gFsm9TRD8upMQJLW0bSQjej_8-k_4Cxr#scrollTo=f28c52f3
+Actual un-AIEdited notebook:https://colab.research.google.com/drive/1GpngoZxTffP_gd9aaVEO4jTpbJtgR9s8?usp=sharing
 ## Results (held-out test split, 885 images / 905 plates)
 
 | Precision | Recall | mAP@0.5 | mAP@0.5:0.95 | Inference |
